@@ -1,6 +1,5 @@
 package codility.PermMissingElem;
 
-
 public class Solution {
   public int solution(int[] A) {
     boolean[] aux = new boolean[A.length + 1];
